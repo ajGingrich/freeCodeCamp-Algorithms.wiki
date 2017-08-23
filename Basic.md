@@ -1,4 +1,4 @@
-#Basic Algorithims
+# Basic Algorithms
 
 Reverse a String
 
