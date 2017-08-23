@@ -1,9 +1,7 @@
 [Home](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki)
 
-Basic
+[Basic](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Basic-Algorithms)
 
-Intermediate
+[Intermediate](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Intermediate-Algorithms)
 
-Advanced
-
-[Validate US Telephone Numbers](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Validate-US-Telephone-Numbers)
+[Advanced](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Advanced-Algorithms)
