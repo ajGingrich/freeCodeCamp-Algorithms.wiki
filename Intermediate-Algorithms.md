@@ -24,7 +24,7 @@
 
 [Sum all Odd Fibonacci Numbers](#)
 
-[Sum All Primes](#)
+[Sum All Primes](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Sum-All-Primes)
 
 [Smallest Common Multiple](#)
 
