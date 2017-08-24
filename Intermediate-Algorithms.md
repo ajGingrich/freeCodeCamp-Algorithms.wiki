@@ -15,3 +15,27 @@
 [Missing Letters](#)
 
 [Boo Who](#)
+
+[Sorted Union](#)
+
+[Convert HTML Entities](#)
+
+[Spinal Tap Case](#)
+
+[Sum all Odd Fibonacci Numbers](#)
+
+[Sum All Primes](#)
+
+[Smallest Common Multiple](#)
+
+[Finders Keepers](#)
+
+[Drop It](#)
+
+[Steam Roller](#)
+
+[Binary Agents](#)
+
+[Everything Be True](#)
+
+[Arguments Optional](#)
