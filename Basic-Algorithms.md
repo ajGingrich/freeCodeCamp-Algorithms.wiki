@@ -1,12 +1,12 @@
-[Reverse a String](#)
+[Reverse a String](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Reverse-a-String)
 
-[Factorialize a Number](#)
+[Factorialize a Number](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Factorialize-a-Number)
 
-[Check for Palindromes](#)
+[Check for Palindromes](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Check-for-Palindromes)
 
-[Find the Longest Word in a String](#)
+[Find the Longest Word in a String](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Find-the-Longest-Word-in-a-String)
 
-[Title Case Sentence](#)
+[Title Case Sentence](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Title-Case-a-Sentence)
 
 [Return Largest Numbers in Arrays](#)
 
