@@ -10,6 +10,8 @@ function reverseString(str) {
     str = str.split("").reverse().join("");
     return str;
 }
+
+reverseString('The lazy dog jumped over the quick brown fox');
 ```
 
 #### Java
