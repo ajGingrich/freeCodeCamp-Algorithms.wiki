@@ -9,6 +9,7 @@ We'll pass strings with varying formats, such as `"racecar"`, `"RaceCar"`, and `
 
 We'll also pass strings with special symbols, such as `"2A3*3a2"`, `"2A3 3a2"`, and `"2_A3*3#A2"`.
 
+#### Javascript
 ```javascript
 function palindrome(str) {
     var smallS = str.toLowerCase().replace(/\W/g, "").replace(/_/g, "");
@@ -17,6 +18,38 @@ function palindrome(str) {
         return true;
     }
     else {
+        return false;
+    }
+}
+```
+
+#### Java
+```java
+public class Algorithm {
+    public static void main(String[] args) {
+
+        boolean result = checkPalindrome("race car");
+        System.out.println(result);
+    }
+
+    private static boolean checkPalindrome(String str) {
+
+        //remove all extraneous characters and convert to lowercase
+        String trim = str.replaceAll("[^a-zA-z]", "").toLowerCase();
+
+        //reverse it
+        char[] arr = trim.toCharArray();
+        char[] bar = new char[arr.length];
+
+        for (int i = arr.length - 1; i >= 0; i--) {
+            bar[i] = arr[arr.length - 1 - i];
+        }
+        String reversed = new String(bar);
+
+        //check if reverse is equal to original for a palindrome.
+        if (Objects.equals(trim, reversed)) {
+            return true;
+        }
         return false;
     }
 }
