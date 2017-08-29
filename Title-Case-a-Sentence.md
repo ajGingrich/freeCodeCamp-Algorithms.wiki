@@ -15,9 +15,8 @@ function titleCase(str) {
 ```
 #### Java
 ```java
-public class HelloWorld {
+public class Algorithm {
     public static void main(String[] args) {
-
         String result = titleCase("sHoRt AnD sToUt");
         System.out.println(result);
     }
