@@ -8,9 +8,9 @@
 
 [Title Case Sentence](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Title-Case-a-Sentence)
 
-[Return Largest Numbers in Arrays](#)
+[Return Largest Numbers in Arrays](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Return-Largest-Numbers-in-Arrays)
 
-[Confirm the Ending](#)
+[Confirm the Ending](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Confirm-The-Ending)
 
 [Repeat a string repeat a string](#)
 
