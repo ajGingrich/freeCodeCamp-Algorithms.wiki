@@ -12,7 +12,7 @@
 
 [Confirm the Ending](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Confirm-The-Ending)
 
-[Repeat a string repeat a string](#)
+[Repeat a string repeat a string](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Repeat-a-string-repeat-a-string)
 
 [Truncate a string](#)
 
