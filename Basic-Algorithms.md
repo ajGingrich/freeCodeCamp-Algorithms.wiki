@@ -14,9 +14,9 @@
 
 [Repeat a string repeat a string](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Repeat-a-string-repeat-a-string)
 
-[Truncate a string](#)
+[Truncate a string](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Truncate-a-string)
 
-[Chunky Monkey](#)
+[Chunky Monkey](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Chunky-Monkey)
 
 [Slasher Flick](#)
 
