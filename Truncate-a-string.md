@@ -29,7 +29,7 @@ truncateString("A-tisket a-tasket A green and yellow basket", 11);
 
 #### Java
 ```java
-public class HelloWorld {
+public class Algorithm {
     public static void main(String[] args) {
 
         String result = truncateString("Peter Piper picked a peck of pickled peppers", 2);
