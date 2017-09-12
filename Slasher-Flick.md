@@ -3,6 +3,14 @@ Return the remaining elements of an array after chopping off `n` elements from t
 The head means the beginning of the array, or the zeroth index.
 
 #### Javascript
+```javascript
+function slasher(arr, howMany) {
+    arr.splice(0,howMany);
+    return arr;
+}
+
+slasher([1, 2, 3], 2);
+```
 
 #### Java
 ```java
@@ -39,3 +47,10 @@ public class HelloWorld {
 ```
 
 #### Python
+```python
+def slasher_flick(arr, num):
+    return arr[num:]
+
+result = slasher_flick([1, 2, "chicken", 3, "potatoes", "cheese", 4], 5)
+print(result)
+```
