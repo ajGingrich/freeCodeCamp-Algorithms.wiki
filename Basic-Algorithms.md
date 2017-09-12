@@ -20,9 +20,9 @@
 
 [Slasher Flick](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Slasher-Flick)
 
-[Mutations](#)
+[Mutations](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Mutations)
 
-[Falsy Bouncer](#)
+[Falsy Bouncer](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Falsy-Bouncer)
 
 [Seek and Destroy](#)
 
