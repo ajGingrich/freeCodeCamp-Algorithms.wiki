@@ -18,7 +18,7 @@
 
 [Chunky Monkey](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Chunky-Monkey)
 
-[Slasher Flick](#)
+[Slasher Flick](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Slasher-Flick)
 
 [Mutations](#)
 
