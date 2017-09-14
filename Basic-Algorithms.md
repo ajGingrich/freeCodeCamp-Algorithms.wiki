@@ -24,7 +24,7 @@
 
 [Falsy Bouncer](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Falsy-Bouncer)
 
-[Seek and Destroy](#)
+[Seek and Destroy](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Seek-and-Destroy)
 
 [Where do I belong](#)
 
