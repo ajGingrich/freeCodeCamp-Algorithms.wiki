@@ -35,9 +35,9 @@ public class Algorithm {
         System.out.println(result);
     }
 
-    private static List<Integer> seekDestroy(List<Integer> list, int... args) {
-        System.out.println(args[1]);
-        return list.stream().filter(n -> args[0] != n).collect(Collectors.toList());
+    private static List<Integer> seekDestroy(List<Integer> list, Integer... args) {
+        List<Integer> arguments = Arrays.asList(args);
+        return list.stream().filter(n -> !arguments.contains(n)).collect(Collectors.toList());
     }
 }
 ```
