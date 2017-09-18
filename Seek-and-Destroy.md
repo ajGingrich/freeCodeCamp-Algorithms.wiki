@@ -42,7 +42,7 @@ public class Algorithm {
 }
 ```
 
-####Python
+#### Python
 ```python
 def seek_destroy(l, *args):
     return filter(lambda x: x not in args, l)
