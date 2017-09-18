@@ -26,6 +26,6 @@
 
 [Seek and Destroy](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Seek-and-Destroy)
 
-[Where do I belong](#)
+[Where do I belong](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Where-do-I-belong%3F)
 
 [Caesars Cipher](#)
