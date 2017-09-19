@@ -1,4 +1,4 @@
-[Sum All Numbers in Range](#)
+[Sum All Numbers in a Range](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Sum-All-Numbers-in-a-Range)
 
 [Diff Two Arrays](#)
 
