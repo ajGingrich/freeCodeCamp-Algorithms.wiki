@@ -1,6 +1,6 @@
 [Sum All Numbers in a Range](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Sum-All-Numbers-in-a-Range)
 
-[Diff Two Arrays](#)
+[Diff Two Arrays](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Diff-Two-Arrays)
 
 [Roman Numeral Converter](#)
 
