@@ -4,7 +4,7 @@
 
 [Roman Numeral Converter](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Roman-Numeral-Converter)
 
-[Wherefore art thou](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Wherefore-Art-Though)
+[Wherefore art thou](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Wherefore-Art-Thou)
 
 [Search and Replace](#)
 
