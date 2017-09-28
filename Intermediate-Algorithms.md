@@ -6,7 +6,7 @@
 
 [Wherefore art thou](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Wherefore-Art-Thou)
 
-[Search and Replace](#)
+[Search and Replace](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Search-and-Replace)
 
 [Pig Latin](#)
 
