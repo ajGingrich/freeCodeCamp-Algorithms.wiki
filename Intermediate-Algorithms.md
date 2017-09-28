@@ -8,7 +8,7 @@
 
 [Search and Replace](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Search-and-Replace)
 
-[Pig Latin](#)
+[Pig Latin](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Pig-Latin)
 
 [DNA Pairing](#)
 
