@@ -8,10 +8,58 @@ Input strings are guaranteed to be English words in all lowercase.
 
 #### Javascript
 ```javascript
+function translatePigLatin(str) {
+    var arr = str.split("");
+    var vowels = ["a", "e", "i", "o", "u"];
+    var vindex = [];
+
+    for (var i=0; i < vowels.length; i++) {
+        if (arr.indexOf(vowels[i]) != -1) {
+            vindex.push(arr.indexOf(vowels[i]));
+        }
+    }
+
+    var firstVowel = Math.min(/*...vindex*/);
+    if (firstVowel == 0) {
+        str = str + "way";
+    }
+    else {
+        str = str.slice(firstVowel, str.length) + str.slice(0, firstVowel) + "ay";
+    }
+    return str;
+}
+
+translatePigLatin("consonant");
 ```
 
 #### Java
 ```java
+public class HelloWorld {
+    public static void main(String[] args) {
+        String result = pigLatin("eight");
+        System.out.println(result);
+    }
+
+    private static String pigLatin(String word) {
+
+        String vowels = "aeiou";
+        // determine first vowel
+        int first = 0;
+        for (int i=0; i<word.length(); i++) {
+            if (vowels.indexOf(word.charAt(i)) != -1) {
+                first = i;
+                break;
+            }
+        }
+
+        if (first == 0) {
+            word += "way";
+        } else {
+            word = word.substring(first) + word.substring(0, first) + "ay";
+        }
+        return word;
+    }
+}
 ```
 
 #### Python
