@@ -10,7 +10,7 @@
 
 [Pig Latin](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Pig-Latin)
 
-[DNA Pairing](#)
+[DNA Pairing](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/DNA-Pairing)
 
 [Missing Letters](#)
 
