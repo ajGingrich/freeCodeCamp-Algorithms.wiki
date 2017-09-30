@@ -4,7 +4,7 @@ These algorithms are from the curriculum at [freeCodeCamp](http://freecodecamp.o
 
 | [Basic](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Basic-Algorithms)       | [Intermediate](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Intermediate-Algorithms)            | [Advanced](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Advanced-Algorithms)   |
 | ------------- |:-------------:| -----:|
-| [Reverse a String](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Reverse-a-String)| [Sum All Numbers in a Range](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Sum-All-Numbers-in-a-Range) | $1600 |   
+| [Reverse a String](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Reverse-a-String)| [Sum All Numbers in a Range](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Sum-All-Numbers-in-a-Range) | [Validate US Telephone Numbers](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Validate-US-Telephone-Numbers) |   
 | [Factorialize a Number](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Factorialize-a-Number)      | [Diff Two Arrays](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Diff-Two-Arrays)      |   $12 |
 | [Check for Palindromes](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Check-for-Palindromes) | [Roman Numeral Converter](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Roman-Numeral-Converter)      |    $1 | 
 | [Find the Longest Word in a String](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Find-the-Longest-Word-in-a-String) | [Wherefore art thou](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Wherefore-Art-Thou)      |    $1 | 
