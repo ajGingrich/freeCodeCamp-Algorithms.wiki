@@ -12,7 +12,7 @@
 
 [DNA Pairing](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/DNA-Pairing)
 
-[Missing Letters](#)
+[Missing Letters](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Missing-Letters)
 
 [Boo Who](#)
 
