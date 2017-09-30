@@ -22,5 +22,3 @@ These algorithms are from the curriculum at [freeCodeCamp](http://freecodecamp.o
 | [Caesars Cipher](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Caesars-Cipher) | are neat      |    $1|  
 
 I have solved these using `Javascript`, `Java`, and `Python`. 
-
-Check out each individual problem for a description and the solutions 
