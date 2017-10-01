@@ -14,7 +14,7 @@
 
 [Missing Letters](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Missing-Letters)
 
-[Boo Who](#)
+[Boo Who](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Boo-Who)
 
 [Sorted Union](#)
 
