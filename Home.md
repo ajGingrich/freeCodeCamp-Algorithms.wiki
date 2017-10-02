@@ -13,7 +13,7 @@ These algorithms are from the curriculum at [freeCodeCamp](http://freecodecamp.o
 | [Confirm the Ending](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Confirm-The-Ending) | [DNA Pairing](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/DNA-Pairing)      |    $1 |
 | [Repeat a string repeat a string](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Repeat-a-string-repeat-a-string) | [Missing Letters](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Missing-Letters)      |    $1 | 
 | [Truncate a string](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Truncate-a-string) | [Boo Who](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Boo-Who)      |    $1 | 
-| [Chunky Monkey](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Chunky-Monkey) | are neat      |    $1 | 
+| [Chunky Monkey](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Chunky-Monkey) | [Sorted Union](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Sorted-Union)      |    $1 | 
 | [Slasher Flick](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Slasher-Flick) | are neat      |    $1 | 
 | [Mutations](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Mutations) | are neat      |    $1 | 
 | [Falsy Bouncer](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Falsy-Bouncer) | are neat      |    $1 | 
