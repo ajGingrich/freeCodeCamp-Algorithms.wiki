@@ -16,7 +16,7 @@
 
 [Boo Who](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Boo-Who)
 
-[Sorted Union](#)
+[Sorted Union](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Sorted-Union)
 
 [Convert HTML Entities](#)
 
