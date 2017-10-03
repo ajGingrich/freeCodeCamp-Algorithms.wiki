@@ -18,7 +18,7 @@
 
 [Sorted Union](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Sorted-Union)
 
-[Convert HTML Entities](#)
+[Convert HTML Entities](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Convert-HTML-Entities)
 
 [Spinal Tap Case](#)
 
