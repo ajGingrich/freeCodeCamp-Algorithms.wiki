@@ -14,11 +14,12 @@ These algorithms are from the curriculum at [freeCodeCamp](http://freecodecamp.o
 | [Repeat a string repeat a string](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Repeat-a-string-repeat-a-string) | [Missing Letters](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Missing-Letters)      |    $1 | 
 | [Truncate a string](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Truncate-a-string) | [Boo Who](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Boo-Who)      |    $1 | 
 | [Chunky Monkey](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Chunky-Monkey) | [Sorted Union](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Sorted-Union)      |    $1 | 
-| [Slasher Flick](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Slasher-Flick) | are neat      |    $1 | 
-| [Mutations](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Mutations) | are neat      |    $1 | 
-| [Falsy Bouncer](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Falsy-Bouncer) | are neat      |    $1 | 
-| [Seek and Destroy](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Seek-and-Destroy) | are neat      |    $1|
-| [Where do I belong](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Where-do-I-belong%3F) | are neat      |    $1|  
-| [Caesars Cipher](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Caesars-Cipher) | are neat      |    $1|  
+| [Slasher Flick](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Slasher-Flick) | [Convert HTML Entities](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Convert-HTML-Entities)      |    $1 | 
+| [Mutations](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Mutations) | [Spinal Tap Case]()      |    $1 | 
+| [Falsy Bouncer](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Falsy-Bouncer) | [Sum all Odd Fibonacci Numbers]()      |    $1 | 
+| [Seek and Destroy](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Seek-and-Destroy) | [Sum All Primes]()      |    $1|
+| [Where do I belong](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Where-do-I-belong%3F) | [Smallest Common Multiple]()      |    $1|  
+| [Caesars Cipher](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Caesars-Cipher) | [Finders Keepers]()     |    $1|  
+| **--** | [Drop It]()     |    **--** |  
 
 I have solved these using `Javascript`, `Java`, and `Python`. 
