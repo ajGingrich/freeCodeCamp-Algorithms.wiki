@@ -20,7 +20,7 @@
 
 [Convert HTML Entities](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Convert-HTML-Entities)
 
-[Spinal Tap Case](#)
+[Spinal Tap Case](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Spinal-Tap-Case)
 
 [Sum all Odd Fibonacci Numbers](#)
 
