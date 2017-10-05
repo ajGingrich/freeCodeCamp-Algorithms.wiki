@@ -22,7 +22,7 @@
 
 [Spinal Tap Case](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Spinal-Tap-Case)
 
-[Sum all Odd Fibonacci Numbers](#)
+[Sum all Odd Fibonacci Numbers](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Sum-All-Odd-Fibonacci-Numbers)
 
 [Sum All Primes](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Sum-All-Primes)
 
