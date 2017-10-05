@@ -16,7 +16,7 @@ These algorithms are from the curriculum at [freeCodeCamp](http://freecodecamp.o
 | [Chunky Monkey](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Chunky-Monkey) | [Sorted Union](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Sorted-Union)      |    **--** | 
 | [Slasher Flick](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Slasher-Flick) | [Convert HTML Entities](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Convert-HTML-Entities)      |    **--** | 
 | [Mutations](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Mutations) | [Spinal Tap Case](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Spinal-Tap-Case)      |    **--** | 
-| [Falsy Bouncer](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Falsy-Bouncer) | [Sum all Odd Fibonacci Numbers]()      |    **--** | 
+| [Falsy Bouncer](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Falsy-Bouncer) | [Sum all Odd Fibonacci Numbers](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Sum-All-Odd-Fibonacci-Numbers)      |    **--** | 
 | [Seek and Destroy](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Seek-and-Destroy) | [Sum All Primes]()      |    **--**|
 | [Where do I belong](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Where-do-I-belong%3F) | [Smallest Common Multiple]()      |    **--**|  
 | [Caesars Cipher](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Caesars-Cipher) | [Finders Keepers]()     |    **--**|  
