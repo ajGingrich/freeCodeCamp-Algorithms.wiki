@@ -4,6 +4,7 @@ A prime number is defined as a number greater than one and having only two divis
 
 The provided number may not be a prime.
 
+#### Javascript
 ```javascript
 function sumPrimes(num) {
     var arr = [];
@@ -28,4 +29,14 @@ function sumPrimes(num) {
 
     return sum;
 }
+
+sumPrimes(10);
+```
+
+#### Java
+```java
+```
+
+#### Python
+```python
 ```
