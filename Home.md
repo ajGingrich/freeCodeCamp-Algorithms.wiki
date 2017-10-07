@@ -18,7 +18,7 @@ These algorithms are from the curriculum at [freeCodeCamp](http://freecodecamp.o
 | [Mutations](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Mutations) | [Spinal Tap Case](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Spinal-Tap-Case)      |    **--** | 
 | [Falsy Bouncer](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Falsy-Bouncer) | [Sum all Odd Fibonacci Numbers](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Sum-All-Odd-Fibonacci-Numbers)      |    **--** | 
 | [Seek and Destroy](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Seek-and-Destroy) | [Sum All Primes](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Sum-All-Primes)      |    **--**|
-| [Where do I belong](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Where-do-I-belong%3F) | [Smallest Common Multiple]()      |    **--**|  
+| [Where do I belong](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Where-do-I-belong%3F) | [Smallest Common Multiple](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Smallest-Common-Multiple)      |    **--**|  
 | [Caesars Cipher](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Caesars-Cipher) | [Finders Keepers]()     |    **--**|  
 | **--** | [Drop It]()     |    **--** |  
 | **--** | [Steam Roller]()     |    **--** |  
