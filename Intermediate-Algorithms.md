@@ -26,7 +26,7 @@
 
 [Sum All Primes](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Sum-All-Primes)
 
-[Smallest Common Multiple](#)
+[Smallest Common Multiple](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Smallest-Common-Multiple)
 
 [Finders Keepers](#)
 
