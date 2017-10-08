@@ -28,7 +28,7 @@
 
 [Smallest Common Multiple](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Smallest-Common-Multiple)
 
-[Finders Keepers](#)
+[Finders Keepers](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Finders-Keepers)
 
 [Drop It](#)
 
