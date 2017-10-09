@@ -20,7 +20,7 @@ These algorithms are from the curriculum at [freeCodeCamp](http://freecodecamp.o
 | [Seek and Destroy](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Seek-and-Destroy) | [Sum All Primes](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Sum-All-Primes)      |    **--**|
 | [Where do I belong](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Where-do-I-belong%3F) | [Smallest Common Multiple](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Smallest-Common-Multiple)      |    **--**|  
 | [Caesars Cipher](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Caesars-Cipher) | [Finders Keepers](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Finders-Keepers)     |    **--**|  
-| **--** | [Drop It]()     |    **--** |  
+| **--** | [Drop It](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Drop-It)     |    **--** |  
 | **--** | [Steam Roller]()     |    **--** |  
 | **--** | [Binary Agents]()     |    **--** |  
 | **--** | [Everything Be True]()     |    **--** |  
