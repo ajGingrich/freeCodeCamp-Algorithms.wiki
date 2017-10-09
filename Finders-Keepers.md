@@ -17,4 +17,13 @@ findElement([1, 2, 3, 4], function(num){ return num % 2 === 0; });
 
 #### Python
 ```python
+def finders_keepers(arr, func):
+    res = filter(func, arr)
+    if len(res) > 1:
+        return res[0]
+    else:
+        return None
+
+result = finders_keepers([1, 3, 5, 8, 9, 10], lambda num: num % 2 == 0)
+print(result)
 ```
