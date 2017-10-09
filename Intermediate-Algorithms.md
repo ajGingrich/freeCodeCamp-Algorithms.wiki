@@ -30,7 +30,7 @@
 
 [Finders Keepers](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Finders-Keepers)
 
-[Drop It](#)
+[Drop It](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Drop-It)
 
 [Steam Roller](#)
 
