@@ -30,7 +30,7 @@ public class Algorithm {
     public static void main(String[] args) {
         ArrayList<Integer> param = new ArrayList<>(Arrays.asList(1, 2, 3, 7, 4));
 
-        String res = Arrays.toString(filter(param, (i) -> i > 3).toArray());
+        String res = Arrays.toString(dropElements(param, (i) -> i > 3).toArray());
         System.out.println(res);
     }
 
@@ -38,7 +38,7 @@ public class Algorithm {
         boolean test(int num);
     }
 
-    private static ArrayList<Integer> filter(ArrayList<Integer> arr, passFunc lambda) {
+    private static ArrayList<Integer> dropElements(ArrayList<Integer> arr, passFunc lambda) {
         ArrayList<Integer> copy = new ArrayList<>(arr);
 
         for (int i: copy) {
@@ -55,4 +55,17 @@ public class Algorithm {
 
 #### Python
 ```python
+def drop_elements(arr, func):
+    copy = arr[:]
+
+    for item in copy:
+        if func(item):
+            return arr
+        else:
+            del arr[0]
+    return arr
+
+
+result = drop_elements([1, 2, 3, 9, 2], lambda num: num > 2)
+print(result)
 ```
