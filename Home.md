@@ -23,7 +23,7 @@ These algorithms are from the curriculum at [freeCodeCamp](http://freecodecamp.o
 | **--** | [Drop It](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Drop-It)     |    **--** |  
 | **--** | [Steam Roller](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Steamroller)     |    **--** |  
 | **--** | [Binary Agents](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Binary-Agents)     |    **--** |  
-| **--** | [Everything Be True]()     |    **--** |  
+| **--** | [Everything Be True](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Everything-Be-True)     |    **--** |  
 | **--** | [Arguments Optional]()     |    **--** |  
 
 I have solved these using `Javascript`, `Java`, and `Python`. 
