@@ -34,7 +34,7 @@
 
 [Steam Roller](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Steamroller)
 
-[Binary Agents](#)
+[Binary Agents](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Binary-Agents)
 
 [Everything Be True](#)
 
