@@ -18,7 +18,7 @@ function binaryAgent(str) {
 
 #### Java
 ```java
-public class HelloWorld {
+public class Algorithm {
 
     public static void main(String[] args) {
         String res = binaryAgent("01001001 00100000 01101100 01101111 01110110 01100101 00100000 " +
@@ -42,4 +42,17 @@ public class HelloWorld {
 
 #### Python
 ```python
+def binary_agents(binary):
+    arr = binary.split(' ')
+    res = ""
+
+    for c in arr:
+        res += chr(int(c[:], 2))
+
+    return res
+
+result = binary_agents("01000001 01110010 01100101 01101110 00100111 01110100 00100000 01100010 01101111 01101110 "
+                       "01100110 01101001 01110010 01100101 01110011 00100000 01100110 01110101 01101110 00100001 "
+                       "00111111")
+print(result)
 ```
