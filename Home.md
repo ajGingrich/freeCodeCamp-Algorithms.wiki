@@ -22,7 +22,7 @@ These algorithms are from the curriculum at [freeCodeCamp](http://freecodecamp.o
 | [Caesars Cipher](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Caesars-Cipher) | [Finders Keepers](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Finders-Keepers)     |    **--**|  
 | **--** | [Drop It](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Drop-It)     |    **--** |  
 | **--** | [Steam Roller](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Steamroller)     |    **--** |  
-| **--** | [Binary Agents]()     |    **--** |  
+| **--** | [Binary Agents](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Binary-Agents)     |    **--** |  
 | **--** | [Everything Be True]()     |    **--** |  
 | **--** | [Arguments Optional]()     |    **--** |  
 
