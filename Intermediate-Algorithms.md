@@ -36,6 +36,6 @@
 
 [Binary Agents](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Binary-Agents)
 
-[Everything Be True](#)
+[Everything Be True](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Everything-Be-True)
 
 [Arguments Optional](#)
