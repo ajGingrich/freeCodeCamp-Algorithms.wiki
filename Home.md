@@ -24,6 +24,6 @@ These algorithms are from the curriculum at [freeCodeCamp](http://freecodecamp.o
 | **--** | [Steam Roller](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Steamroller)     |    **--** |  
 | **--** | [Binary Agents](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Binary-Agents)     |    **--** |  
 | **--** | [Everything Be True](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Everything-Be-True)     |    **--** |  
-| **--** | [Arguments Optional]()     |    **--** |  
+| **--** | [Arguments Optional](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Arguments-Optional)     |    **--** |  
 
 I have solved these using `Javascript`, `Java`, and `Python`. 
