@@ -21,4 +21,16 @@ function truthCheck(collection, pre) {
 
 #### Python
 ```python
+def truth_check(data, pre):
+    for user in data:
+        if pre not in user:
+            return False
+        if not user[pre]:
+            return False
+    return True
+
+
+result = truth_check([{"user": "Tinky-Winky", "sex": "male"}, {"user": "Dipsy", "sex": "male"}, 
+                      {"user": "Laa-Laa", "sex": "female"}, {"user": "Po", "sex": "female"}], "sex")
+print(result)
 ```
