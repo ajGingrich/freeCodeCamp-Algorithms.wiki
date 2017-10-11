@@ -38,4 +38,4 @@
 
 [Everything Be True](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Everything-Be-True)
 
-[Arguments Optional](#)
+[Arguments Optional](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Arguments-Optional)
