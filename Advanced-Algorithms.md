@@ -1,6 +1,6 @@
 [Validate US Telephone Numbers](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Validate-US-Telephone-Numbers)
 
-[Record Collection](#)
+[Record Collection](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Record-Collection)
 
 [Symmetric Difference](#)
 
