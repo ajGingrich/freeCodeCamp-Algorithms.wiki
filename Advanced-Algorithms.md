@@ -2,7 +2,7 @@
 
 [Record Collection](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Record-Collection)
 
-[Symmetric Difference](#)
+[Symmetric Difference](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Symmetric-Difference)
 
 [Exact Change](#)
 
