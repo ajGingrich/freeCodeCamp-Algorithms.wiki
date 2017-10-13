@@ -75,6 +75,8 @@ function telephoneCheck(str) {
 
 #### Java
 ```java
+import java.util.regex.*;
+
 public class Algorithm {
 
     public static void main(String[] args) {
