@@ -4,15 +4,15 @@
 
 [Symmetric Difference](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Symmetric-Difference)
 
-[Exact Change](#)
+[Exact Change](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Exact-Change)
 
-[Inventory Update](#)
+[Inventory Update](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Inventory-Update)
 
-[No repeats please](#)
+[No repeats please](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/No-Repeats-Please)
 
-[Make a Person](#)
+[Make a Person](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Make-a-Person)
 
-[Map the Debris](#)
+[Map the Debris](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Map-the-Debris)
 
-[Pairwise](#)
+[Pairwise](https://github.com/ajGingrich/freeCodeCamp-Algorithms/wiki/Pairwise)
 
