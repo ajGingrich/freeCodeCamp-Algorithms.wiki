@@ -103,6 +103,7 @@ public class Algorithm {
         Matcher h = hyphen.matcher(num);
 
         if (h.find()) {
+            if (num.charAt(0) == '-') return false;
             Pattern h1 = Pattern.compile("\\d\\d\\d-\\d\\d\\d\\d");
             Matcher hMatch1 = h1.matcher(num);
             if (!hMatch1.find()) return false;
