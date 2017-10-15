@@ -55,7 +55,6 @@ public class HelloWorld {
         Integer[] param5  = {5, 3, 9, 8};
         Integer[] param6  = {1};
 
-        //answer 2, 3, 4, 6, 7
         String res = Arrays.toString(sym(param1, param2, param3, param4, param5, param6));
         System.out.println(res);
     }
