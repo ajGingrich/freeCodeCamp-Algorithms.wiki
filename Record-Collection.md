@@ -107,7 +107,7 @@ public class HelloWorld {
     }
 
     private static JsonObject updateCollection(int id, String prop, String value, JsonObject data) {
-        // javax objects are mutable so can't be edited in Java
+        // javax objects are immutable so can't be edited in Java
         return data;
     }
 }
